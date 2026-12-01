@@ -36,9 +36,11 @@ export const meeting = {
     "https://www.google.com/maps/place/Les+Roches+Marbella,+Spain,+Global+Hospitality+Education/@36.5045821,-4.944065,15z",
 } as const;
 
+const monthlyEstimate = "$15 a month";
+
 export const costs = {
-  headline: "About $10 a month \u2014 roughly one coffee a week.",
-  intlDuesAmount: "$60 USD",
+  headline: `About ${monthlyEstimate} \u2014 roughly one coffee a week.`,
+  intlDuesAmount: "$72 USD",
   intlDuesPeriod: "every 6 months",
   intlDuesNote: "Toastmasters International membership dues",
   localFeeAmount: "\u20AC20",
@@ -48,7 +50,7 @@ export const costs = {
   joiningFeePeriod: "one-time",
   joiningFeeNote: "New-member fee \u2014 only if you have never joined Toastmasters before",
   firstSixMonthsNote:
-    "Your first six months as a brand-new member work out to about $105 total for 26 weekly meetings.",
+    "Your first six months as a brand-new member work out to about $120 total for 26 weekly meetings.",
   nonprofitNote:
     "Toastmasters is a registered non-profit. Every fee goes back into the program, learning materials, and running the club \u2014 nobody profits.",
 } as const;
@@ -109,7 +111,7 @@ export const benefits = [
   },
   {
     title: "Real progress, real cheap",
-    body: "Weekly practice for about $10 a month. Compare that to a single coaching session and the value becomes obvious.",
+    body: `Weekly practice for about ${monthlyEstimate}. Compare that to a single coaching session and the value becomes obvious.`,
     icon: "coin",
   },
 ] as const;
@@ -148,7 +150,7 @@ export const faqs = [
   },
   {
     q: "How much does it cost?",
-    a: "About $10 a month. Toastmasters International dues are $60 USD every 6 months. Our local club fee is \u20AC20 every 6 months. New members also pay a one-time $25 USD joining fee if you have never been in Toastmasters before. Toastmasters is a non-profit \u2014 these fees cover materials and the cost of running the organization.",
+    a: `About ${monthlyEstimate}. Toastmasters International dues are ${costs.intlDuesAmount} ${costs.intlDuesPeriod}. Our local club fee is ${costs.localFeeAmount} ${costs.localFeePeriod}. New members also pay a ${costs.joiningFeePeriod} ${costs.joiningFeeAmount} joining fee if you have never been in Toastmasters before. Toastmasters is a non-profit \u2014 these fees cover materials and the cost of running the organization.`,
   },
   {
     q: "Do I have to commit for a long time?",

@@ -39,10 +39,28 @@ describe("meeting", () => {
 
 describe("costs", () => {
   it("documents all fee components", () => {
-    expect(costs.intlDuesAmount).toBeTruthy();
-    expect(costs.localFeeAmount).toBeTruthy();
-    expect(costs.joiningFeeAmount).toBeTruthy();
-    expect(costs.headline).toBeTruthy();
+    expect(costs.intlDuesAmount).toBe("$72 USD");
+    expect(costs.localFeeAmount).toBe("\u20AC20");
+    expect(costs.joiningFeeAmount).toBe("$25 USD");
+    expect(costs.headline).toContain("$15 a month");
+    expect(costs.firstSixMonthsNote).toContain("$120");
+  });
+
+  it("keeps pricing copy aligned across headline, benefits, and FAQ", () => {
+    const monthlyMatch = costs.headline.match(/\$\d+ a month/i);
+    expect(monthlyMatch).not.toBeNull();
+    const monthlyPhrase = monthlyMatch![0].toLowerCase();
+
+    const pricingBenefit = benefits.find((b) => /\$\d+ a month/i.test(b.body));
+    expect(pricingBenefit).toBeDefined();
+    expect(pricingBenefit!.body.toLowerCase()).toContain(monthlyPhrase);
+
+    const costFaq = faqs.find((f) => /cost/i.test(f.q));
+    expect(costFaq).toBeDefined();
+    expect(costFaq!.a.toLowerCase()).toContain(monthlyPhrase);
+    expect(costFaq!.a).toContain(costs.intlDuesAmount);
+    expect(costFaq!.a).toContain(costs.localFeeAmount);
+    expect(costFaq!.a).toContain(costs.joiningFeeAmount);
   });
 });
 

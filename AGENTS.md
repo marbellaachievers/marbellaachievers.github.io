@@ -38,7 +38,7 @@ Single-page landing site. Sticky top nav with anchor links; hamburger on mobile.
 1. **Hero** — club + Toastmasters logos, strong headline, primary CTA (Visit a meeting) + secondary (Message us on WhatsApp). Background: dark overlay on a meeting photo.
 2. **Why join** — 4–6 benefit cards: public speaking confidence, leadership skills, Pathways curriculum, friendly community, international network, English-language practice.
 3. **What happens at a meeting** — short explainer of the meeting format: prepared speeches, Table Topics (impromptu), evaluations, roles. Note duration (~90 min) and the reassurance that first-time guests are **never** asked to speak.
-4. **Pricing / Value** — three cards (Intl dues, local fee, one-time joining), non-profit note, "≈ $10/month" headline, value anchor against single-session coaching.
+4. **Pricing / Value** — three cards (Intl dues, local fee, one-time joining), non-profit note, "≈ $15/month" headline, value anchor against single-session coaching.
 5. **About the club** — short history (chartered 2003-02-07, club #00005183, Area E01), values, photo carousel from `assets/images/`.
 6. **Meetings** — when & where, Google Maps iframe, guest policy (first visit free, arrive by 19:45), room info (Room 0.7 at Les Roches Marbella), Christmas break note.
 7. **How to Join** — numbered 2-step process (see §4.6). Clean, scannable, with the "Visit Club" button as the explicit first action.
@@ -80,13 +80,13 @@ All of the following should live in `src/data/site.ts` so a single edit propagat
 
 | Fee                             | Amount      | Frequency      | Applies to                           |
 | ------------------------------- | ----------- | -------------- | ------------------------------------ |
-| Toastmasters International dues | **$60 USD** | every 6 months | all members                          |
+| Toastmasters International dues | **$72 USD** | every 6 months | all members                          |
 | One-time new-member joining fee | **$25 USD** | once           | first-time Toastmasters members only |
 | Local Achievers Club fee        | **€20**     | every 6 months | all members                          |
 
-- First 6 months for a new member: **≈ $100 total** for 26 weekly meetings.
-- Renewal: **$60 USD + €20** every 6 months (≈ $14/month).
-- Headline framing: **"About $10/month — roughly one coffee a week."**
+- First 6 months for a new member: **≈ $120 total** for 26 weekly meetings.
+- Renewal: **$72 USD + €20** every 6 months (≈ $15–$16/month).
+- Headline framing: **"About $15/month — roughly one coffee a week."**
 - Always pair the prices with **"Toastmasters is a registered non-profit"** — dues fund the program, materials, and supplies; nobody profits.
 
 ### 4.3 Contact & social links
